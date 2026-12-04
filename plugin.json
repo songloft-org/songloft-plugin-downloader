@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
   "name": "歌曲下载",
-  "version": "2026.10.8",
+  "version": "2026.12.4.0",
   "description": "将 WebDAV/Subsonic 等自有网络存储中的歌曲下载到服务端本地，支持自定义目录结构和元数据嵌入",
   "author": "Songloft Team",
   "homepage": "https://github.com/songloft-org/songloft-plugin-downloader",
@@ -17,8 +17,9 @@
     "songs.write",
     "playlists.read"
   ],
-  "download_url": "https://github.com/songloft-org/songloft-plugin-downloader/releases/download/v2026.10.8/downloader.jsplugin.zip",
+  "download_url": "https://github.com/songloft-org/songloft-plugin-downloader/releases/download/v2026.12.4.0/downloader.jsplugin.zip",
   "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-downloader/main/plugin.json",
-  "entryHash": "",
-  "zipHash": ""
+  "entryHash": "71a99e4d298912e012fe5c303ab2dbd99ffebf35645a2e337a920a72ed25117a",
+  "zipHash": "c614a774328fc3edb04e34e846c971a753987425375be16f5043eccc1a17464b",
+  "releaseSource": "44c3c094a278a9c92ef9e2f4ef0bab570c15a4c1"
 }
